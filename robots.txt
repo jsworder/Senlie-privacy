@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# 后台与接口路径不抓取（本静态站点不含这些路径，仅为统一规范）
+Disallow: /admin/
+Disallow: /api/

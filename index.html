@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>森猎智能助手 Privacy Policy | 森猎智能助手 隐私政策</title>
+<meta name="description" content="Privacy Policy for the Chrome extension 森猎智能助手 (Senlie AI assistant). 森猎智能助手浏览器扩展的隐私政策：不收集个人信息，简历内容仅在本地处理并发送至用户自行配置的招聘系统。">
+<meta name="color-scheme" content="light">
+<style>
+  :root{
+    --bg:#ffffff;
+    --text:#1f2328;
+    --muted:#57606a;
+    --border:#d0d7de;
+    --accent:#0b5cad;
+    --code-bg:#f6f8fa;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-size:17px;
+    line-height:1.7;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:820px; margin:0 auto; padding:48px 24px 80px;}
+  header{border-bottom:1px solid var(--border); padding-bottom:24px; margin-bottom:32px;}
+  h1{font-size:32px; line-height:1.3; margin:0 0 12px; letter-spacing:-0.02em;}
+  h2{font-size:22px; line-height:1.4; margin:40px 0 12px; padding-top:8px; border-top:1px solid var(--border);}
+  p{margin:12px 0;}
+  ul{padding-left:24px; margin:12px 0;}
+  li{margin:6px 0;}
+  code{
+    background:var(--code-bg); color:var(--text); padding:2px 6px; border-radius:4px;
+    font-size:0.88em;
+    font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+  }
+  a{color:var(--accent); text-decoration:underline; text-underline-offset:2px;}
+  a:hover{text-decoration-thickness:2px;}
+  a:focus-visible{outline:3px solid var(--accent); outline-offset:2px; border-radius:2px;}
+  .sub{color:var(--muted); font-size:0.9em; margin:6px 0;}
+  .slash{color:var(--muted); font-weight:400;}
+  footer{margin-top:56px; padding-top:20px; border-top:1px solid var(--border); font-size:0.85em; color:var(--muted);}
+  hr.sep{margin:56px 0; border:0; border-top:1px solid var(--border);}
+  @media (max-width:600px){
+    .wrap{padding:32px 16px 60px;}
+    h1{font-size:26px;}
+    h2{font-size:20px;}
+    body{font-size:16px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Privacy Policy <span class="slash" aria-hidden="true">|</span> <span lang="zh-CN">隐私政策</span></h1>
+    <p class="sub">
+      Extension: <strong>森猎智能助手 (Senlie AI assistant)</strong><br>
+      Last updated: Dec 14, 2026
+    </p>
+    <p class="sub" lang="zh-CN">
+      扩展程序：<strong>森猎智能助手</strong><br>
+      最近更新：2026 年 12 月 14 日
+    </p>
+  </header>
+
+  <section lang="en">
+    <h2 id="en-overview">1. Overview</h2>
+    <p>
+      森猎智能助手 is a productivity tool designed for corporate recruiters. It enables one-click import of
+      candidate resumes from job boards and professional social networks into the recruiter's own
+      enterprise recruitment collaboration system. The extension filters irrelevant page content and
+      performs duplicate detection to reduce manual data entry.
+    </p>
+
+    <h2 id="en-no-collect">2. Information We Do NOT Collect</h2>
+    <p>
+      <strong>The developer does not collect, receive, store, or transmit any personally identifiable
+      information (PII) through this extension.</strong> Specifically:
+    </p>
+    <ul>
+      <li>We do not operate any analytics, telemetry, tracking, or advertising SDKs.</li>
+      <li>We do not maintain any server-side database of candidate or recruiter data.</li>
+      <li>Resume content parsed from web pages is processed temporarily in the browser's local memory and
+          is transmitted <em>only</em> to the enterprise recruitment system endpoint configured by the
+          user. The developer has no access to this data.</li>
+    </ul>
+
+    <h2 id="en-storage">3. Local Storage</h2>
+    <p>
+      The extension uses the browser's <code>chrome.storage</code> API to persist user preferences on the
+      local device, including but not limited to:
+    </p>
+    <ul>
+      <li>The endpoint URL of the user's own recruitment system;</li>
+      <li>Field-mapping and parsing preferences;</li>
+      <li>UI settings such as panel position and display options.</li>
+    </ul>
+    <p>
+      This data remains on the user's device and is never uploaded to any server controlled by the
+      developer. Clearing the extension's data in the browser removes all locally stored information.
+    </p>
+
+    <h2 id="en-permissions">4. Permissions and Their Purpose</h2>
+    <p>The extension requests only the following minimum necessary permissions:</p>
+    <ul>
+      <li><code>storage</code> — used to save the user's local configuration described in Section 3, such
+          as the recruitment system endpoint and panel settings.</li>
+      <li><code>activeTab</code> — used to access the currently active tab only after the user explicitly
+          clicks the extension icon, so that the resume-import panel can be shown on that page. The
+          extension does not read other tabs.</li>
+      <li><code>host permissions</code> — used to inject the resume-import panel and read resume content on
+          the job board and professional social network pages where the user chooses to import a resume,
+          and to download the extension's rule-update file from the developer's static file server. The
+          extension does not use this access for any purpose unrelated to importing resumes.</li>
+    </ul>
+
+    <h2 id="en-sharing">5. Data Sharing and Disclosure</h2>
+    <p>
+      We do not sell, rent, trade, or otherwise transfer any user data to third parties. We do not use or
+      transfer user data for purposes unrelated to the extension's single purpose described above. We do
+      not use or transfer user data to determine creditworthiness or for lending or other financial
+      purposes.
+    </p>
+
+    <h2 id="en-retention">6. Data Retention</h2>
+    <p>
+      Because the developer does not collect or store user data on any server, there is no retention
+      period to disclose. All local data can be deleted at any time by removing the extension or clearing
+      browser data.
+    </p>
+
+    <h2 id="en-security">7. Security</h2>
+    <p>
+      All communication between the extension and the recruiter's recruitment system is expected to occur
+      over HTTPS. Users are responsible for the security configuration of their own recruitment system
+      endpoints.
+    </p>
+
+    <h2 id="en-children">8. Children's Privacy</h2>
+    <p>
+      The extension is a business tool intended for professional recruiters and is not directed at
+      children under the age of 13. We do not knowingly collect information from children.
+    </p>
+
+    <h2 id="en-changes">9. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Any changes will be posted on this page with an
+      updated revision date. Continued use of the extension after changes constitutes acceptance of the
+      revised policy.
+    </p>
+
+    <h2 id="en-contact">10. Contact Us</h2>
+    <p>
+      If you have any questions or concerns about this Privacy Policy, please contact us at
+      <a href="mailto:support@senlie.cn">support@senlie.cn</a>.
+    </p>
+  </section>
+
+  <hr class="sep">
+
+  <section lang="zh-CN">
+    <h2 id="zh-overview">1. 概述</h2>
+    <p>
+      森猎智能助手是一款面向企业招聘人员的效率工具，用于将招聘网站及职业社交平台上的候选人简历一键导入
+      招聘人员自有的企业招聘协作系统。本扩展会自动过滤页面中的无关内容，并进行简历查重，以减少手工录入工作。
+    </p>
+
+    <h2 id="zh-no-collect">2. 我们不收集的信息</h2>
+    <p>
+      <strong>开发者不会通过本扩展收集、接收、存储或传输任何可识别个人身份的信息（PII）。</strong>具体而言：
+    </p>
+    <ul>
+      <li>我们不接入任何统计分析、遥测、追踪或广告 SDK。</li>
+      <li>我们不在服务端维护任何候选人或招聘人员的数据数据库。</li>
+      <li>从网页解析出的简历内容仅在浏览器本地内存中临时处理，并且<em>仅</em>传输至用户自行配置的企业
+          招聘系统接口。开发者无法访问该等数据。</li>
+    </ul>
+
+    <h2 id="zh-storage">3. 本地存储</h2>
+    <p>
+      本扩展使用浏览器的 <code>chrome.storage</code> 接口在本地设备上保存用户偏好，包括但不限于：
+    </p>
+    <ul>
+      <li>用户自有招聘系统的接口地址；</li>
+      <li>字段映射与解析偏好设置；</li>
+      <li>面板位置、显示选项等界面设置。</li>
+    </ul>
+    <p>
+      该数据始终保留在用户设备上，绝不会上传至开发者控制的任何服务器。在浏览器中清除扩展数据即可删除全部本地信息。
+    </p>
+
+    <h2 id="zh-permissions">4. 权限及其用途</h2>
+    <p>本扩展仅申请以下最小必要权限：</p>
+    <ul>
+      <li><code>storage</code> —— 用于保存第 3 节所述的用户本地配置与偏好，例如招聘系统接口地址与面板设置。</li>
+      <li><code>activeTab</code> —— 仅在用户主动点击扩展图标后访问当前活动的标签页，以便在该页面展示简历导入面板。
+          本扩展不会读取其他标签页。</li>
+      <li><code>host permissions</code> —— 用于在用户选择导入简历的招聘网站及职业社交平台页面上注入导入面板、
+          读取页面中的简历内容，并从开发者的静态文件服务器下载扩展的规则更新文件；本扩展不会将该访问权限用于
+          与简历导入无关的任何用途。</li>
+    </ul>
+
+    <h2 id="zh-sharing">5. 数据共享与披露</h2>
+    <p>
+      我们不会向任何第三方出售、出租、交易或以其他方式转让用户数据。我们不会将用户数据用于与本扩展单一用途
+      无关的目的。我们不会将用户数据用于信用评估、借贷或其他金融用途。
+    </p>
+
+    <h2 id="zh-retention">6. 数据保留</h2>
+    <p>
+      由于开发者不在任何服务器上收集或存储用户数据，因此无需披露保留期限。您可以随时通过卸载扩展或
+      清除浏览器数据来删除全部本地信息。
+    </p>
+
+    <h2 id="zh-security">7. 安全</h2>
+    <p>
+      本扩展与招聘人员的招聘系统之间的通信预期通过 HTTPS 进行。用户需自行负责其招聘系统接口的安全配置。
+    </p>
+
+    <h2 id="zh-children">8. 儿童隐私</h2>
+    <p>
+      本扩展是面向专业招聘人员的商业工具，不面向 13 岁以下儿童。我们不会故意收集儿童的信息。
+    </p>
+
+    <h2 id="zh-changes">9. 政策变更</h2>
+    <p>
+      我们可能会不时更新本隐私政策。任何变更都将发布在本页面并更新修订日期。变更生效后继续使用本扩展，
+      即表示您接受修订后的政策。
+    </p>
+
+    <h2 id="zh-contact">10. 联系我们</h2>
+    <p>
+      如果您对本隐私政策有任何疑问或顾虑，请通过
+      <a href="mailto:support@senlie.cn">support@senlie.cn</a> 联系我们。
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 Senlie. All rights reserved. 森猎智能科技（上海）有限公司</p>
+  </footer>
+
+</div>
+</body>
+</html>
